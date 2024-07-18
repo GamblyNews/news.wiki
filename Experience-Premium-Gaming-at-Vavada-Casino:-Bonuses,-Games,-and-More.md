@@ -16,7 +16,7 @@ Overall, Vavada Casino provides a thrilling and rewarding gaming experience with
 
 Links
 For more details on the best online casinos, check out our [casino rankings](https://bonushub.net/).
-
+https://bonushub.net/
 Vavada Casino review,
 Vavada Casino bonuses,
-Play at Vavada Casino
+Play at Vavada Casino 
